@@ -1,6 +1,6 @@
 ;;; standard-wombat-theme.el --- Like the built-in wombat theme, but more consistent  -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2026 Free Software Foundation, Inc.
+;; Copyright (C) 2026-2027  Free Software Foundation, Inc.
 
 ;; Author: Elijah Gabe Pérez <eg642616@gmail.com>,
 ;;         Protesilaos <info@protesilaos.com>
